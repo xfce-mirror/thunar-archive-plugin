@@ -51,7 +51,7 @@ msgstr "Netika atrasts piemērots arhīvu pārvaldnieks"
 #: thunar-archive-plugin/tap-provider.c:273
 #: thunar-archive-plugin/tap-provider.c:329
 msgid "Failed to extract files"
-msgstr "Neizdevās atspiest failus"
+msgstr "Neizdevās atspiest datnes"
 
 #. execute the action associated with the menu item
 #: thunar-archive-plugin/tap-provider.c:370
