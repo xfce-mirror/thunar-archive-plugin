@@ -416,7 +416,7 @@ tap_provider_get_file_menu_items (ThunarxMenuProvider *menu_provider,
       if (G_LIKELY (can_write))
         {
           /* append the "Extract Here" menu item */
-          item = thunarx_menu_item_new ("Tap::extract-here",
+          item = thunarx_menu_item_new ("Tap_extract-here",
                                         _("Extract _Here"),
                                         dngettext (GETTEXT_PACKAGE,
                                                    "Extract the selected archive in the current folder",
@@ -436,7 +436,7 @@ tap_provider_get_file_menu_items (ThunarxMenuProvider *menu_provider,
         }
 
       /* append the "Extract To..." menu item */
-      item = thunarx_menu_item_new ("Tap::extract-to",
+      item = thunarx_menu_item_new ("Tap_extract-to",
                                     _("_Extract To..."),
                                     dngettext (GETTEXT_PACKAGE,
                                                "Extract the selected archive",
@@ -456,7 +456,7 @@ tap_provider_get_file_menu_items (ThunarxMenuProvider *menu_provider,
     }
 
     /* append the "Create Archive..." menu item */
-    item = thunarx_menu_item_new ("Tap::create-archive",
+    item = thunarx_menu_item_new ("Tap_create-archive",
                                   _("Create _Archive..."),
                                   dngettext (GETTEXT_PACKAGE,
                                               "Create an archive with the selected object",
@@ -523,7 +523,7 @@ tap_provider_get_dnd_menu_items (ThunarxMenuProvider *menu_provider,
     }
 
   /* setup the "Extract here" menu item */
-  item = thunarx_menu_item_new ("Tap::extract-here-dnd",
+  item = thunarx_menu_item_new ("Tap_extract-here-dnd",
                                 /* TRANSLATORS: This is the label of the Drag'n'Drop "Extract here" menu item */
                                 _("_Extract here"),
                                 dngettext (GETTEXT_PACKAGE,
@@ -598,6 +598,3 @@ tap_provider_child_watch (GPid     pid,
   /* need to cleanup */
   g_spawn_close_pid (pid);
 }
-
-
-
