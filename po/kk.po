@@ -21,7 +21,7 @@ msgstr ""
 #. prepare the dialog to query the preferred archiver for the user
 #: thunar-archive-plugin/tap-backend.c:79
 msgid "Select an archive manager"
-msgstr "Архивтер басқарушысын таңдаңыз"
+msgstr "Архив басқарушысын таңдау"
 
 #: thunar-archive-plugin/tap-backend.c:82
 msgid "_Cancel"
@@ -36,13 +36,13 @@ msgstr "_ОК"
 msgid ""
 "Please select your preferred archive manager\n"
 "from the list of available applications below:"
-msgstr "Өзіңіздің таңдамалы архивтерді басқару\nқолданбасын төмендегі тізімнен таңдаңыз:"
+msgstr "Төмендегі қолжетімді қолданбалар тізімінен\nархив басқарушысын таңдаңыз:"
 
 #. tell the user that we cannot handle the specified mime types
 #: thunar-archive-plugin/tap-backend.c:277
 #: thunar-archive-plugin/tap-backend.c:426
 msgid "No suitable archive manager found"
-msgstr "Сәйкес архивтерді басқару қолданбасы табылмады"
+msgstr "Сәйкес архив басқарушысы табылмады"
 
 #. execute the action associated with the menu item
 #. execute the action
@@ -54,7 +54,7 @@ msgstr "Файлдарды тарқату сәтсіз аяқталды"
 #. execute the action associated with the menu item
 #: thunar-archive-plugin/tap-provider.c:370
 msgid "Failed to create archive"
-msgstr "Архивті жасау сәтсіз аяқталды"
+msgstr "Архив жасау сәтсіз аяқталды"
 
 #: thunar-archive-plugin/tap-provider.c:424
 msgid "Extract _Here"
@@ -63,28 +63,28 @@ msgstr "Осын_да тарқату"
 #: thunar-archive-plugin/tap-provider.c:426
 msgid "Extract the selected archive in the current folder"
 msgid_plural "Extract the selected archives in the current folder"
-msgstr[0] "Ерекшеленген архивт(ерд)і ағымдағы бумаға тарқату"
-msgstr[1] "Ерекшеленген архивт(ерд)і ағымдағы бумаға тарқату"
+msgstr[0] "Таңдалған архивті ағымдағы бумаға тарқату"
+msgstr[1] "Таңдалған архивтерді ағымдағы бумаға тарқату"
 
 #: thunar-archive-plugin/tap-provider.c:444
 msgid "_Extract To..."
-msgstr "Қ_айда тарқату..."
+msgstr "Тарқататын буманы _таңдау..."
 
 #: thunar-archive-plugin/tap-provider.c:446
 msgid "Extract the selected archive"
 msgid_plural "Extract the selected archives"
-msgstr[0] "Ерекшеленген архивті тарқату"
-msgstr[1] "Ерекшеленген архивті тарқату"
+msgstr[0] "Таңдалған архивті тарқату"
+msgstr[1] "Таңдалған архивтерді тарқату"
 
 #: thunar-archive-plugin/tap-provider.c:464
 msgid "Create _Archive..."
-msgstr "_Архивті жасау..."
+msgstr "_Архив жасау..."
 
 #: thunar-archive-plugin/tap-provider.c:466
 msgid "Create an archive with the selected object"
 msgid_plural "Create an archive with the selected objects"
-msgstr[0] "Ерекшеленген нәрсе(лер)ден архивті жасау"
-msgstr[1] "Ерекшеленген нәрсе(лер)ден архивті жасау"
+msgstr[0] "Таңдалған нысаннан архив жасау"
+msgstr[1] "Таңдалған нысандардан архив жасау"
 
 #. TRANSLATORS: This is the label of the Drag'n'Drop "Extract here" menu item
 #: thunar-archive-plugin/tap-provider.c:532
@@ -94,5 +94,5 @@ msgstr "Осында _тарқату"
 #: thunar-archive-plugin/tap-provider.c:534
 msgid "Extract the selected archive here"
 msgid_plural "Extract the selected archives here"
-msgstr[0] "Ерекшеленген архивт(ерд)і осында тарқату"
-msgstr[1] "Ерекшеленген архивт(ерд)і осында тарқату"
+msgstr[0] "Таңдалған архивті осында тарқату"
+msgstr[1] "Таңдалған архивтерді осында тарқату"
