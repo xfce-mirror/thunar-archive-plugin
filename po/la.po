@@ -20,7 +20,7 @@ msgstr ""
 #. prepare the dialog to query the preferred archiver for the user
 #: thunar-archive-plugin/tap-backend.c:79
 msgid "Select an archive manager"
-msgstr "Sēlige adminīstrātōrem archīvōrum"
+msgstr "Sēlige administrātōrem tabulāriōrum"
 
 #: thunar-archive-plugin/tap-backend.c:82
 msgid "_Cancel"
@@ -35,13 +35,13 @@ msgstr "_Satis"
 msgid ""
 "Please select your preferred archive manager\n"
 "from the list of available applications below:"
-msgstr "Sēlige adminīstrātōrem archīvōrum ex indice infrā:"
+msgstr "Sēlige administrātōrem tabulāriōrum praelātum ex indice applicātiōnum infrā:"
 
 #. tell the user that we cannot handle the specified mime types
 #: thunar-archive-plugin/tap-backend.c:277
 #: thunar-archive-plugin/tap-backend.c:426
 msgid "No suitable archive manager found"
-msgstr "Aptus adminīstrātor archīvōrum nōn inventus est"
+msgstr "Nūllus aptus administrātor tabulāriōrum inventus est"
 
 #. execute the action associated with the menu item
 #. execute the action
@@ -53,45 +53,45 @@ msgstr "Plicās extrahere nōn potuit"
 #. execute the action associated with the menu item
 #: thunar-archive-plugin/tap-provider.c:370
 msgid "Failed to create archive"
-msgstr "Archīvum creare nōn potuit"
+msgstr "Tabulārium creāre nōn potuit"
 
 #: thunar-archive-plugin/tap-provider.c:424
 msgid "Extract _Here"
-msgstr "Extrahe _Hic"
+msgstr "Extrahe _hīc"
 
 #: thunar-archive-plugin/tap-provider.c:426
 msgid "Extract the selected archive in the current folder"
 msgid_plural "Extract the selected archives in the current folder"
-msgstr[0] "Extrahe archīvum sēlēctum in directōriō praesentī"
-msgstr[1] "Extrahe archīva sēlēcta in directōriō praesentī"
+msgstr[0] "Extrahe tabulārium sēlēctum in directōriō praesentī"
+msgstr[1] "Extrahe tabulāria sēlēcta in directōriō praesentī"
 
 #: thunar-archive-plugin/tap-provider.c:444
 msgid "_Extract To..."
-msgstr "_Extrahe Ad..."
+msgstr "_Extrahe ad..."
 
 #: thunar-archive-plugin/tap-provider.c:446
 msgid "Extract the selected archive"
 msgid_plural "Extract the selected archives"
-msgstr[0] "Extrahe sēlēctum archivum"
-msgstr[1] "Extrahe sēlēcta archiva"
+msgstr[0] "Extrahe tabulārium sēlēctum"
+msgstr[1] "Extrahe tabulāria sēlēcta"
 
 #: thunar-archive-plugin/tap-provider.c:464
 msgid "Create _Archive..."
-msgstr "Creā _Archivum..."
+msgstr "Creā _tabulārium..."
 
 #: thunar-archive-plugin/tap-provider.c:466
 msgid "Create an archive with the selected object"
 msgid_plural "Create an archive with the selected objects"
-msgstr[0] "Creā archivum cum selectō objectō"
-msgstr[1] "Creā archivum cum selectīs objectīs"
+msgstr[0] "Creā tabulārium ex rē sēlēctā"
+msgstr[1] "Creā tabulārium ex rēbus sēlēctīs"
 
 #. TRANSLATORS: This is the label of the Drag'n'Drop "Extract here" menu item
 #: thunar-archive-plugin/tap-provider.c:532
 msgid "_Extract here"
-msgstr "Extrahe _Hoc"
+msgstr "_Extrahe hīc"
 
 #: thunar-archive-plugin/tap-provider.c:534
 msgid "Extract the selected archive here"
 msgid_plural "Extract the selected archives here"
-msgstr[0] "Extrahe archīvum sēlēctum hīc"
-msgstr[1] "Extrahe archīva sēlēcta hīc"
+msgstr[0] "Extrahe tabulārium sēlēctum hīc"
+msgstr[1] "Extrahe tabulāria sēlēcta hīc"
