@@ -1,3 +1,25 @@
+0.7.0 (2026-12-30)
+=====
+
+New Features:
+- Add support for PeaZip archive manager
+
+Bugfixes:
+- Fixed the name for ThunarxMenuItem
+- build: Fix typo in optimization level
+
+Maintenance:
+- Rename po/POTFILES.in to po/POTFILES
+- Remove G_GNUC_CONST
+- I18n: Update po/LINGUAS list
+- README.md: Add uninstall info
+- Remove autotools build
+
+Translation Updates:
+  Arabic, Czech, Esperanto, Georgian, Greek, Kabyle, Kazakh, Lao,
+  Latin, Latvian, Norwegian Nynorsk, Persian (Iran), Portuguese
+  (Brazil), Slovenian, Tatar, Thai, Uyghur, Vietnamese
+
 0.6.0 (2025-05-20)
 =====
 Meson has been added as a build system in this release, and the

@@ -1,7 +1,7 @@
 project(
   'thunar-archive-plugin',
   'c',
-version : '0.6.0-dev',
+version : '0.7.0',
   license : 'LGPL-2.0-only',
   meson_version : '>= 0.61.0',
   default_options : ['c_std=gnu11', 'buildtype=debugoptimized', 'warning_level=2']
@@ -9,7 +9,7 @@ version : '0.6.0-dev',
 
 project_namespace = 'thunar-plugins'
 pkgdatadir = get_option('prefix') / get_option('datadir') / meson.project_name()
-copyright_year = '2025'
+copyright_year = '2026'
 
 cc = meson.get_compiler('c')
 gnome = import('gnome')
